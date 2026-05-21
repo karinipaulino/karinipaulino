@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Projetos Elétricos | Karini Paulino</title>
+
+<style>
+
+body{
+  margin:0;
+  background:#020617;
+  color:white;
+  font-family:Arial, sans-serif;
+}
+
+header{
+  padding:25px 60px;
+  background:#0f172a;
+  border-bottom:1px solid #111827;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+header a{
+  color:#3b82f6;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.container{
+  max-width:1400px;
+  margin:auto;
+  padding:60px;
+}
+
+h1{
+  font-size:52px;
+  margin-bottom:15px;
+}
+
+.top-description{
+  color:#94a3b8;
+  max-width:900px;
+  line-height:1.8;
+  margin-bottom:70px;
+}
+
+/* CARD PROJETO */
+
+.project-layout{
+  display:flex;
+  gap:50px;
+  align-items:flex-start;
+  background:#0f172a;
+  border:1px solid #1e293b;
+  border-radius:28px;
+  padding:35px;
+  margin-bottom:60px;
+  box-shadow:0 0 40px rgba(0,0,0,0.35);
+}
+
+.project-info{
+  flex:1;
+}
+
+.project-info h2{
+  font-size:40px;
+  margin-top:0;
+  margin-bottom:20px;
+}
+
+.project-info p{
+  color:#94a3b8;
+  line-height:1.9;
+  font-size:16px;
+}
+
+.scope{
+  margin-top:30px;
+}
+
+.scope span{
+  display:block;
+  margin-bottom:12px;
+  color:#cbd5e1;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:35px;
+  padding:14px 28px;
+  border-radius:14px;
+  border:1px solid #3b82f6;
+  color:#3b82f6;
+  text-decoration:none;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.btn:hover{
+  background:#3b82f6;
+  color:black;
+  box-shadow:0 0 25px #3b82f655;
+}
+
+/* IMAGEM */
+
+.project-image{
+  flex:1;
+}
+
+.project-image img{
+  width:100%;
+  border-radius:22px;
+  border:1px solid #1e293b;
+  transition:0.4s;
+  box-shadow:0 0 25px rgba(0,0,0,0.45);
+}
+
+.project-image img:hover{
+  transform:scale(1.01);
+  border:1px solid #3b82f6;
+  box-shadow:0 0 35px #3b82f655;
+}
+
+/* PREVIEW PDF */
+
+.pdf-preview{
+  margin-top:25px;
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  border:1px solid #1e293b;
+}
+
+.pdf-preview iframe{
+  width:100%;
+  height:500px;
+  border:none;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+.project-layout{
+  flex-direction:column;
+}
+
+.container{
+  padding:30px;
+}
+
+h1{
+  font-size:38px;
+}
+
+.project-info h2{
+  font-size:30px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<a href="index.html#projects">← Voltar para o site</a>
+</header>
+
+<div class="container">
+
+<h1>Projetos Elétricos</h1>
+
+<p class="top-description">
+Projetos desenvolvidos em BIM para empreendimentos residenciais,
+prediais e comerciais, incluindo dimensionamento elétrico,
+compatibilização entre disciplinas, detalhamento executivo
+e documentação técnica.
+</p>
+
+<!-- PROJETO -->
+
+<div class="project-layout">
+
+<div class="project-info">
+
+<h2>Projeto Residencial Alto Padrão</h2>
+
+<p>
+Projeto desenvolvido em metodologia BIM para empreendimento
+residencial de alto padrão, incluindo modelagem elétrica,
+dimensionamento de circuitos, compatibilização entre disciplinas,
+diagramas e documentação executiva.
+</p>
+
+<div class="scope">
+
+<span>• Projeto Elétrico</span>
+<span>• Compatibilização BIM</span>
+<span>• Diagramas Unifilares</span>
+<span>• Distribuição Vertical</span>
+<span>• Tabelas de Carga</span>
+<span>• Modelagem Revit</span>
+<span>• Detalhamento Técnico</span>
+
+</div>
+
+<a href="pdfs/projeto-residencial.pdf"
+class="btn"
+target="_blank">
+
+Visualizar Projeto Completo
+
+</a>
+
+</div>
+
+<div class="project-image">
+
+<a href="pdfs/projeto-residencial.pdf" target="_blank">
+
+<img src="imagens/projeto-residencial.jpg">
+
+</a>
+
+<div class="pdf-preview-ele">
+
+<a href="pdfs/projeto-residencial.pdf"
+target="_blank">
+
+<img src="imagens/projeto-preview-ele.jpg">
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
